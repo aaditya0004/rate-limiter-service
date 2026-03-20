@@ -1,0 +1,50 @@
+# ======================
+# Build Files
+# ======================
+target/
+build/
+*.log
+
+# ======================
+# Maven Wrapper
+# ======================
+.mvn/wrapper/maven-wrapper.jar
+
+# ======================
+# IDE Files
+# ======================
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Environment
+# ======================
+.env
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Redis / Docker (optional)
+# ======================
+dump.rdb
