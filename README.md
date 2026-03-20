@@ -1,7 +1,7 @@
 # 🚀 Distributed Rate Limiter Service
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="250"/>
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="250"/>
 </p>
 
 A scalable backend service built using **Spring Boot + Redis** to control API traffic using a **Fixed Window Rate Limiting algorithm**.
